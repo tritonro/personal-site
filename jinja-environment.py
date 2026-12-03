@@ -46,6 +46,7 @@ about = Page("about", "About", '/about')
 now = Page("now", "Now", '/now')
 projects = Page("projects", "Projects", "projects")
 resume = Page("resume", "Resum&#233;", 'resume' )
-my_site = Site([home, about, now, projects, resume])
+err404 = Page("error404", "404", "/404")
+my_site = Site([home, about, now, projects, resume, err404])
 my_site.render_site()
 
