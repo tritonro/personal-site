@@ -1,5 +1,4 @@
 import jinja2
-from collections import namedtuple
 from dataclasses import dataclass, asdict
 from enum import auto, Enum 
 import os
@@ -19,7 +18,7 @@ class Page:
    name: "str"
    display_name: "str"
    link: "str"
-   page_type: Page.PageType = PageType.MAIN
+   page_type: PageType = PageType.MAIN
 
    def get_dp_name(self): 
       return self.display_name
@@ -56,7 +55,6 @@ now = Page("now", "Now", '/now')
 projects = Page("projects", "Projects", "projects")
 resume = Page("resume", "Resum&#233;", 'resume' )
 err404 = Page("error404", "404", "/404", Page.PageType.ERROR)
-print(err404.is_main)
 my_site = Site([home, about, now, projects, resume, err404])
 my_site.render_site()
 
