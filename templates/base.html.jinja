@@ -42,9 +42,11 @@
     <nav aria-label="Main">
         <ul>
 {% for p in site.pages: %}
+            {% if p.is_main%}
             <li>
                 <a href="{{p.link}}" {% if current_page == p.name %}aria-current="page"{% endif %}>{{p.display_name | safe}} </a>
             </li>
+            {%endif%}
 {% endfor %}
         </ul>
     </nav>
