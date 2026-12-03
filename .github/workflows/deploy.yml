@@ -15,7 +15,7 @@ jobs:
       # Remove these three steps if public_html/ is committed and not generated
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.14"
       - run: pip install -r requirements.txt
       - run: python jinja-environment.py   # should write output to public_html/
 
