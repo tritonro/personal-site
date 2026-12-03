@@ -527,7 +527,7 @@
         --nav-color: var(--army-green, #687257ff); 
         --bg-color: #FCF4E1;
         --heading-color: #5A716A;
-        --text-color: #2e2e2f;
+        --text-color: var(var(--off-black),#2e2e2f);
         --link-color: #0341A5;
 
             .toggle-label{
@@ -633,7 +633,6 @@
         }
     }
     #resume {
-        --resume-text-color: white;
         html{
             background-color: #fdfdfd;
         }
@@ -645,7 +644,7 @@
             }
 
             td, ul, li, a{
-                color: var(--resume-text-color, white);
+                color: var(--text-color, white);
             }
 
         }
@@ -682,17 +681,17 @@
 
 
         table{
-            color: var(--resume-text-color, white);
+            color: var(--text-color, white);
         }
         tbody {
-            border-top: 1px solid var(--resume-text-color, white);
-            border-bottom: 1px solid var(--resume-text-color, white);
+            border-top: 1px solid var(--text-color, white);
+            border-bottom: 1px solid var(--text-color, white);
         }
         th {
-            border-top: 1px solid var(--resume-text-color, white);
+            border-top: 1px solid var(--text-color, white);
         }
         .math{
-            color: var(--resume-text-color, white);
+            color: var(--text-color, white);
         }
 
         input[required]:invalid + label, textarea[required]:invalid + label{
